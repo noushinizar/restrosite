@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">AURUM</div>
+
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#reserve">Reservation</a></li>
+        </ul>
+
+        <a href="#reserve" class="btn">Book Table</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Fine Dining <span class="gold">Redefined</span></h1>
+
+        <p>
+          Experience exceptional cuisine crafted by award-winning chefs, paired
+          with world-class hospitality in an elegant atmosphere.
+        </p>
+
+        <a href="#reserve" class="btn">Reserve Your Table</a>
+      </div>
+    </section>
+
+    <section class="about fade" id="about">
+      <img
+        src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80"
+      />
+
+      <div>
+        <h2 style="font-size: 55px; margin-bottom: 20px">
+          Luxury Meets Culinary Art
+        </h2>
+
+        <p style="line-height: 2; color: #bbb; font-size: 17px">
+          At Aurum, every dish tells a story. From premium ingredients to
+          exquisite presentation, our chefs create unforgettable dining
+          experiences inspired by international cuisine.
+        </p>
+
+        <br />
+
+        <button class="btn">Explore Menu</button>
+      </div>
+    </section>
+
+    <section id="menu">
+      <h2 class="section-title fade">Signature Menu</h2>
+
+      <div class="menu-grid">
+        <div class="card fade">
+          <img
+            src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80"
+          />
+
+          <div class="card-content">
+            <h3>Wagyu Steak</h3>
+
+            <p>Premium Japanese Wagyu with truffle butter.</p>
+
+            <div class="price">$78</div>
+          </div>
+        </div>
+
+        <div class="card fade">
+          <img
+            src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80"
+          />
+
+          <div class="card-content">
+            <h3>Truffle Pizza</h3>
+
+            <p>Wood-fired artisan pizza with fresh truffle.</p>
+
+            <div class="price">$42</div>
+          </div>
+        </div>
+
+        <div class="card fade">
+          <img
+            src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=80"
+          />
+
+          <div class="card-content">
+            <h3>Seafood Platter</h3>
+
+            <p>Fresh lobster, oysters and grilled prawns.</p>
+
+            <div class="price">$95</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2 class="section-title fade">Why Guests Love Us</h2>
+
+      <div class="features">
+        <div class="feature fade">
+          <span>🍷</span>
+          <h3>Premium Wine</h3>
+          <p>Exclusive international collection.</p>
+        </div>
+
+        <div class="feature fade">
+          <span>👨‍🍳</span>
+          <h3>Master Chefs</h3>
+          <p>Michelin-inspired cuisine.</p>
+        </div>
+
+        <div class="feature fade">
+          <span>🎻</span>
+          <h3>Live Music</h3>
+          <p>Elegant evening performances.</p>
+        </div>
+
+        <div class="feature fade">
+          <span>⭐</span>
+          <h3>Luxury Service</h3>
+          <p>Personalized five-star hospitality.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation fade" id="reserve">
+      <div>
+        <h2 style="font-size: 60px">Reserve Your Evening</h2>
+
+        <p style="margin-top: 20px; color: #bbb; line-height: 2">
+          Book your table and indulge in an unforgettable culinary experience.
+          Reservations are confirmed instantly.
+        </p>
+      </div>
+
+      <form id="booking">
+        <input type="text" placeholder="Full Name" required />
+
+        <input type="email" placeholder="Email Address" required />
+
+        <input type="date" required />
+
+        <input type="time" required />
+
+        <select required>
+          <option>Guests</option>
+
+          <option>2 Guests</option>
+          <option>4 Guests</option>
+          <option>6 Guests</option>
+          <option>8 Guests</option>
+        </select>
+
+        <textarea placeholder="Special Requests"></textarea>
+
+        <button class="btn" style="width: 100%">Confirm Reservation</button>
+      </form>
+    </section>
+
+    <footer>
+      <h2 style="color: var(--gold); font-size: 34px">AURUM</h2>
+
+      <br />
+
+      <p>Luxury Dining • Fine Cuisine • Elegant Evenings</p>
+
+      <br />
+
+      <p>© 2026 Aurum Restaurant. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
